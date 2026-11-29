@@ -1,3 +1,5 @@
+![image-prompt-reverse-engineer banner](banner.png)
+
 # image-prompt-reverse-engineer
 
 拿到一张**已完成的图片**，把它拆成能复刻该图的提示词。拆解媒介与风格归属、构图骨架、光、镜头与焦面、材质、色彩、文字版式七层，输出「一份可粘贴的提示词 + 一行层级自查」。
